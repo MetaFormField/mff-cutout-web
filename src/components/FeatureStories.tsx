@@ -3,7 +3,7 @@ import './FeatureStories.css'
 
 const stories = [
   ['free', '完全免费', '创作尽兴', '无需买单', '无次数限制，无下载水印。', 'FREE TO CREATE'],
-  ['ai', 'AI 自动识别', '背景退。', '主角登场', '搭载 BiRefNet 模型，自动识别图像主体。', 'FIND YOUR FOCUS'],
+  ['ai', 'AI 自动识别', '背景退去', '主角登场', '搭载 BiRefNet 模型，自动识别图像主体。', 'FIND YOUR FOCUS'],
   ['privacy', '本地隐私处理', '你的图片', '只在你这里', '图片在浏览器本地处理，无需上传服务器。', 'STAYS WITH YOU'],
   ['resolution', '原分辨率下载', '好细节', '值得被保留', '透明 PNG 免费下载；设备限制时，明确显示实际导出尺寸。', 'MADE FOR THE DETAILS'],
 ] as const
