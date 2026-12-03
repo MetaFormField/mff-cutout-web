@@ -247,7 +247,7 @@ function App() {
         <footer className="site-footer">
           <div className="footer-about">
             <strong>CUTOUT | 免费在线AI抠图工具</strong>
-            <p>专为小团队或自由设计师开发免费又好用的AI抠图工具。完全免注册，只需上传图片，AI就能自动识别主体并去除背景，轻松生成透明 PNG 图片。支持 JPG、PNG 格式，实时预览抠图效果。处理完成后可直接下载高清图片，没有水印，也没有使用次数限制。<br />和其他抠图网站不同的是，所有图片都在你的浏览器本地处理，无需上传到服务器，不用担心隐私泄露。首次加载下载一次AI抠图模型即可，打开网页就能用，免费、简单、省心，让抠图不再麻烦。</p>
+            <p>专为小团队美工或自由设计师开发免费又好用的AI抠图工具。完全免注册，只需上传图片，AI就能自动识别主体并去除背景，轻松生成透明 PNG 图片。支持 JPG、PNG 格式，实时预览抠图效果。处理完成后可直接下载高清图片，没有水印，也没有使用次数限制。<br />和其他抠图网站不同的是，所有图片都在你的浏览器本地处理，无需上传到服务器，不用担心隐私泄露。首次加载下载一次AI抠图模型即可，打开网页就能用，免费、简单、省心，让抠图不再麻烦。</p>
             <strong>商务合作</strong><p>视觉设计&nbsp; 软件开发&nbsp; 数字孪生三维建模&nbsp; Ai Agent Skill开发</p>
             <strong>更多技术仓库</strong><p><a className="github-link" href="https://github.com/MetaFormField" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3.3-.37 6.8-1.62 6.8-7.4A5.8 5.8 0 0 0 19.3 3 5.4 5.4 0 0 0 19.15 0S17.95-.4 15 1.55a14 14 0 0 0-7 0C5.05-.4 3.85 0 3.85 0A5.4 5.4 0 0 0 3.7 3a5.8 5.8 0 0 0-1.5 4.1c0 5.77 3.5 7.02 6.8 7.4A4.8 4.8 0 0 0 8 18v4M8 19c-3 .92-3-1.5-4.2-2" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg><span>github.com/MetaFormField</span></a></p>
           </div>
